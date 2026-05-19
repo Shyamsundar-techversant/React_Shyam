@@ -1,4 +1,5 @@
-function UserCard(props){
-    return <div>{props.name} , {props.age}</div>
+// By destructuring
+function UserCard({name,age}){
+    return <div>{name} , {age}</div> 
 }
 export default UserCard;
